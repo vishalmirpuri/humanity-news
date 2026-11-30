@@ -3,88 +3,69 @@
   "date": "2026-11-30",
   "items": [
     {
-      "headline": "Gut immune cells sense fibre-driven acidity and help lower blood pressure",
-      "summary": "Researchers report that killer T cells detect the more acidic conditions created when gut bacteria break down dietary fibre, and use that cue to dampen inflammation linked to high blood pressure. In preclinical models, a week on a high-fibre diet made the large intestine more acidic. Animals lacking the acidity sensor GPR65 developed higher blood pressure and organ scarring, and gained less benefit from fibre. Human genetic analyses also link GPR65 to hypertension and heart failure, suggesting a possible future treatment target alongside a simple dietary message."
-    },
-    {
-      "headline": "Plutonium isotopes give South American lake sediments a lasting environmental timeline",
-      "summary": "Researchers show that plutonium-239 and plutonium-240 left by Cold War nuclear tests can date recent lake sediments in South America more reliably than fading cesium-137. Cores from eight lakes in Chile, Argentina and Uruguay record a second plutonium peak consistent with French Pacific tests around 1968 to 1971, sitting above earlier U.S. and Soviet fallout. Because plutonium decays over thousands of years and the isotope ratio acts as a fingerprint of its origin, researchers can better reconstruct soil erosion, pesticide contamination and other recent environmental changes."
-    },
-    {
-      "headline": "Rooftop panels aim to turn city buses into mobile air filters",
-      "summary": "A newly developed rooftop unit for buses, trucks and cabs, called the Wind Panel, uses a vehicle’s motion to draw air through filters targeting PM1, PM2.5 and PM10, with a vertical-axis turbine and optional solar film to generate power. The concept is still early: independent field data on how much pollution a fleet could remove are not yet established, and the device is not presented as a substitute for cutting emissions at their origin. If those tests prove out, everyday transport could add a mobile layer of air monitoring and filtration."
-    },
-    {
-      "headline": "A cargo craft carries new space-station science toward orbit",
-      "summary": "A cargo mission lifted off at 10:47 a.m. Eastern Time on 29 November from Cape Canaveral, sending the Cygnus XL freighter toward the International Space Station with about 11,000 pounds of cargo. The payload includes experiments on drug delivery for cancer and osteoarthritis, predicting cancer spread, treatments for muscle loss, radiation sensing, and food production for future Moon and Mars missions. Astronauts Jessica Watkins and Luke Delaney are scheduled to capture the craft with Canadarm2 around 2:35 a.m. Eastern Time on 1 December. The spacecraft, named S.S. James “Jim” A. Lovell, is expected to remain at the station until May 2027."
-    },
-    {
-      "headline": "A body-temperature gel could lubricate arthritic joints and release medicine for weeks",
-      "summary": "Researchers have designed an injectable liquid that turns into a slippery gel at body temperature, aiming to lubricate damaged joints and slowly release osteoarthritis drugs for weeks after a single shot. The gel holds nanocarriers for poorly water-soluble medicines and uses materials with a history of regulatory acceptance. In laboratory work, the team validated the platform with a compound that activates SIRT6, a protein involved in inflammation and cellular aging. The technology remains at an early proof-of-concept stage and still needs safety and effectiveness studies in patients."
-    },
-    {
-      "headline": "Ice at Mars’s north pole is far cleaner than earlier estimates suggested",
-      "summary": "Scientists adapting methods long used to study snow and ice on Earth find that exposed older ice at Mars’s north pole contains closer to 3% dust by mass, not the 25% once estimated for the uppermost ice. The deposits appear layered like a sandwich, with dustier winter frost over thicker, cleaner ice that is revealed in summer. Because cleaner ice better preserves climate history, the result could improve records of Martian ice ages. The work draws on lander data and orbiter observations."
-    },
-    {
-      "headline": "Hidden wing vibrations could cut aircraft drag and fuel use",
-      "summary": "Researchers report two advances in phononic subsurfaces, engineered materials that use microscopic vibrations to delay the turbulence that increases drag on aircraft wings. A coiled design, called super-resonance, lets the materials work across a broader range of frequencies, while scatterless interference organizes them into lattices that can act over larger surfaces. The latest results are computational, but prototypes already exist and wind-tunnel tests are under way. The approach would not require changing an aircraft’s external shape or adding powered moving parts."
-    },
-    {
-      "headline": "A simple entropy rule may predict the outcome of black hole mergers",
-      "summary": "Physicists propose that after gravitational waves carry away energy and spin, a merged black hole settles into a state that maximizes entropy. This maximum-entropy conjecture predicts the final mass and spin to within a few percent of much more intensive numerical relativity simulations. The finding could offer a shortcut for interpreting gravitational-wave observations and shed light on the physics behind Einstein’s equations."
-    },
-    {
-      "headline": "Chemists finally build a long-sought five-silicon aromatic ring",
-      "summary": "After nearly 50 years of failed attempts, two research teams have independently created pentasilacyclopentadienide, a negatively charged ring of five silicon atoms with aromatic character. The ring is essentially planar but appears to flicker rapidly between nonplanar shapes, challenging how chemists distinguish resonance from equilibrium. Because silicon differs electronically from carbon, the structure could eventually inform new catalysts and materials, though practical uses have not yet been shown."
-    },
-    {
-      "headline": "A diamond tip grows new metal crystals at room temperature",
-      "summary": "Engineers showed that pressing a tiny diamond tip into molybdenum can form new crystal grains at room temperature, a recrystallization process that normally requires heating to about 1,000°C (about 1,800°F). The grains appeared only if the researchers stopped right after a sudden pop-in of a few nanometers; pressing farther made the grains vanish. The highly localized change might one day help repair small defects or tune a metal’s properties in one spot. The team also hopes to test whether altered grain structure can reduce molybdenum’s brittleness at room temperature."
-    },
-    {
-      "headline": "A distant gas giant slips out of view, and may return in decades",
-      "summary": "Researchers using a space telescope report that transits of the gas giant TOI-2535 b, about 1,000 light-years away, grew shorter and shallower over seven years and vanished in 2026. The planet orbits its star every 8.25 days. They conclude that gravitational tugs from another planet on a differently tilted orbit gradually changed the viewing angle from Earth, and they estimate the transits could reappear in 30 to 50 years."
-    },
-    {
-      "headline": "Quantum error correction without constant measuring extends qubit lifetime",
-      "summary": "Two independent teams report that autonomous quantum error correction can restore a protected quantum state without repeatedly measuring error syndromes. Both stored a logical qubit in microwave photons inside a superconducting cavity. One experiment surpassed the break-even point, holding information about 4% longer than the best uncorrected physical qubit in that system. The other extended lifetime to about 2 milliseconds, 18% longer than its best physical qubit, and also improved a sensing measurement."
-    },
-    {
-      "headline": "Releasing a molecular brake helps injured nerves regrow in mice",
-      "summary": "Researchers have identified the aryl hydrocarbon receptor (AHR) as a protein that steers injured neurons toward managing stress rather than rebuilding axons. Removing or inhibiting AHR improved nerve-fibre regeneration and recovery of movement and sensation in mice with spinal cord or peripheral nerve injuries. The regenerative response depends on another protein, HIF-1α. Some AHR-blocking drugs are already in clinical trials for other diseases, but substantial work remains before the approach could be tested safely in people with neurological injuries."
-    },
-    {
-      "headline": "A streamside wildflower in Arunachal Pradesh is confirmed as a new begonia",
-      "summary": "Researchers have formally described Begonia siangensis, a small pink-flowered plant found in 2024 beside a stream in Arunachal Pradesh’s Siang River Valley. Distinct leaf and flower traits set it apart from a similar species. The state already holds 58 of India’s roughly 100 known begonia species, and another new species, Begonia neelamorum, was named this year with help from the Nyishi community’s Neelam clan. Both plants are provisionally listed as Data Deficient, underscoring how much Eastern Himalayan plant life remains to be documented and protected."
-    },
-    {
-      "headline": "A targeted antibiotic plus an antidote revives a discarded drug candidate",
-      "summary": "Researchers have shown in mice that calicheamicin, a compound once considered too toxic for infectious disease, can treat bacterial pneumonia when it is delivered to the infection site and paired with a circulating antidote protein. The conjugate is released by an enzyme found at infection sites, while the antidote, borrowed from the bacterium that makes the compound, intercepts stray drug and protected the liver. The combination cleared Pseudomonas aeruginosa and Staphylococcus aureus infections in mice, and the conjugate also killed MRSA, E. coli and Klebsiella in laboratory tests."
-    },
-    {
-      "headline": "Waste carbon dioxide becomes a protein-rich edible fungus in seven days",
-      "summary": "Engineers used a copper-gold catalyst and electrocatalysis to convert waste carbon dioxide into intermediates that feed Neurospora intermedia, an edible fungus already used in Indonesian oncom. The resulting biomass was about 48.5% protein and could be produced in seven days, using far less water and land than beef or soy in the researchers’ comparisons, with sunlight-to-biomass efficiency reported at 4.35%. Powered by renewable electricity, the process could have net-negative greenhouse gas emissions over its life cycle, the team says. Scaling and consumer products are still ahead."
-    },
-    {
-      "headline": "Light-activated nanorobots deliver more medicine across the blood–brain barrier",
-      "summary": "Engineers have developed BrainBots, biodegradable nanorobots about 250 nanometers across that can be steered with near-infrared light to help drugs cross the blood–brain barrier. In mice, light-activated bots delivered about five times more medication to the brain than inactive ones. When carrying the chemotherapy drug doxorubicin, they slowed glioblastoma growth, extended survival, and reduced systemic toxicity without a detectable breach of the barrier. More safety and delivery research is needed before human studies."
-    },
-    {
       "headline": "A 15-minute clinic test can tell syphilis, herpes and mpox lesions apart",
-      "summary": "A molecular test known as the cobas liat Lesion Panel received U.S. emergency use authorization on 20 November. From a single lesion swab, it distinguishes the bacterium that causes syphilis, herpes simplex viruses 1 and 2, and monkeypox virus in about 15 minutes, allowing treatment to start in the same visit. Unlike blood antibody tests, it detects the pathogen directly when lesions are present. The test is intended for clinics, urgent care and public health facilities and is expected to become available in the United States in the coming months. Emergency use authorization is not the same as full approval."
+      "summary": "A molecular test known as the cobas liat Lesion Panel received U.S. emergency use authorization, which the National Institutes of Health highlighted on 24 November. From a single lesion swab, it distinguishes the bacterium that causes syphilis, herpes simplex viruses 1 and 2, and monkeypox virus in about 15 minutes, so treatment can begin in the same visit. Unlike blood antibody tests, it detects the pathogen directly when lesions are present. The test is intended for clinics, urgent care and public health facilities and is expected to become available in the United States in the coming months. Emergency use authorization is not the same as full approval.",
+      "attribution": "National Institutes of Health. Public domain."
     },
     {
-      "headline": "India cuts tuberculosis deaths by 38% as screening and support expand",
-      "summary": "India’s TB mortality rate fell from 28 deaths per 100,000 people in 2015 to 18 in 2025, a 38% drop, slightly steeper than the global 35% decline. The TB Mukt Bharat Abhiyaan has screened more than 250 million people, and rapid molecular tests were used for 46% of notified cases in 2025, up from 38% in 2024. Nutritional support through Ni-kshay Poshan Yojana and a 94% treatment success rate for drug-susceptible TB are part of the effort. A new incidence estimate for India is still under review."
+      "headline": "Nearly three-quarters of the world's people now use the internet",
+      "summary": "Regular internet use has risen from 28% of the global population in 2010 to 60% a decade later, and now stands at almost three-quarters. The gain has been rapid in every region, but access remains uneven: more than 90% of people in North America and Europe are online, compared with 36% in Sub-Saharan Africa. The measure counts anyone who used the internet at least once in the past three months, so the quality of that access still varies widely.",
+      "attribution": "Hannah Ritchie and Pablo Arriagada, Our World in Data. CC BY."
     },
     {
-      "headline": "First new hormone therapy in more than 20 years is approved for early breast cancer",
-      "summary": "On 23 November, Wilserdly (giredestrant), a once-daily oral estrogen receptor antagonist, was approved as post-surgery treatment for adults with estrogen receptor-positive, HER2-negative stage I–III breast cancer at intermediate to high risk of recurrence. In the 4,170-person lidERA trial, it reduced the risk of invasive recurrence or death by 30% compared with standard hormone therapy. At three years, 92.4% of patients on Wilserdly were alive and free of invasive breast cancer, compared with 89.6% on standard therapy, or about 28 more patients per 1,000. Follow-up continues to see whether the drug also extends overall survival."
+      "headline": "Atlantic nations agree a path to land sharks with their fins still attached",
+      "summary": "After nearly two decades of deadlock, the International Commission for the Conservation of Atlantic Tunas agreed a framework that could require all sharks in the Atlantic to be landed with their fins naturally attached, without exception, as soon as 2030. Fresh sharks would face that rule from 2027. The United States, Japan, the European Union and other partners backed the compromise, a step against shark finning. Delegates also tightened aspects of blue and white marlin management and increased some U.S. tuna quotas.",
+      "attribution": "National Oceanic and Atmospheric Administration. Public domain."
     },
     {
-      "headline": "A complete recipe for the cancer drug Taxol is demonstrated in tobacco plants",
-      "summary": "Researchers have reconstructed the full biological pathway for paclitaxel (Taxol) and produced the drug in Nicotiana benthamiana tobacco plants at levels comparable to yew bark. They introduced more than 20 yew genes to demonstrate the process step by step, creating a blueprint that could also be used in yeast or other hosts. The aim is cheaper, more accessible manufacturing, especially for lower-income countries. Stable, large-scale production will still require making the yew genes a permanent part of the host’s genome."
+      "headline": "Strawberries, cucumbers and lemon basil move forward as food for deep-space crews",
+      "summary": "NASA researchers are testing strawberries, cucumbers and lemon basil as fresh crops that could feed crews on future Moon and Mars missions, while also helping recycle air and water. The leading strawberry variety, Delizz, kept its place after a wild relative produced more fruit but sent out too many runners for tight spacecraft. Cucumbers yielded a steady crop of edible fruit under flight-like conditions, and lemon basil has passed early tests and seed sanitization ahead of trials in plant pillows on the space station.",
+      "attribution": "NASA Science Editorial Team. Public domain."
+    },
+    {
+      "headline": "Hubble charts a dense star field to help a new telescope find hidden planets",
+      "summary": "New Hubble Space Telescope images of the Milky Way's crowded central bulge will help astronomers interpret upcoming observations from the Nancy Grace Roman Space Telescope. Hubble recorded the brightness, ages, composition and motions of individual stars in red visible and near-infrared light, wavelengths that overlap with Roman's view. When Roman later catches microlensing events, those earlier measurements should make it easier to weigh foreground stars and any planets they host.",
+      "attribution": "NASA Hubble Mission Team. Public domain."
+    },
+    {
+      "headline": "Europa Clipper will sling past Earth to speed its journey to Jupiter",
+      "summary": "NASA's Europa Clipper, the largest spacecraft the agency has sent into deep space, is due to fly within about 1,950 to 2,133 miles of Earth on 3 December. The gravity assist will reshape its path and add speed on the way to Jupiter, where it is scheduled to begin orbiting in April 2030 and study whether an ocean beneath Europa's ice could support life. All nine science instruments will collect data during the flyby so teams can calibrate them, including a magnetometer that will later probe the moon's hidden ocean.",
+      "attribution": "NASA Jet Propulsion Laboratory. Public domain."
+    },
+    {
+      "headline": "Faster walking helps many older adults step back from frailty",
+      "summary": "A 16-week trial in retirement communities found that walking at a high, still-safe intensity helped reverse frailty in most participants over 60. In the higher-intensity group, 70% improved by at least one frailty category, compared with 46% who walked at a casual pace, and they also walked farther and took more daily steps. The supervised program met three times a week for 45 minutes and was tailored to each person's ability. Researchers plan to test whether phones and watches could bring the approach to more people.",
+      "attribution": "National Center for Advancing Translational Sciences, National Institutes of Health. Public domain."
+    },
+    {
+      "headline": "A Kenyan county strengthens the front line against disease outbreaks",
+      "summary": "In Isiolo County, Kenya, a CDC partnership has helped a rural clinic grow from seeing 10 to 12 patients a week to more than 50 a day, giving health workers more chances to spot unusual illness early. Partners installed solar power, trained staff in diagnostics and digital surveillance, and backed a footbridge so communities can reach care when a seasonal river rises. The work uses a One Health approach, watching for threats that move between people, livestock and the environment on a busy route toward Ethiopia.",
+      "attribution": "Centers for Disease Control and Prevention. Public domain."
+    },
+    {
+      "headline": "Canada invests in research on women's health from pregnancy to later life",
+      "summary": "Canada's health minister announced more than 18 million dollars in new funding for women's health research and care, including a national network on mental health during pregnancy and after birth. Further support will expand research on perimenopause and menopause and fund clinical guidelines for mental health in that transition, plus work to ease barriers facing older women. Budget 2026 also proposes an additional 19.9 million dollars over five years for the National Women's Health Research Initiative.",
+      "attribution": "Canadian Institutes of Health Research, Government of Canada. Open Government Licence."
+    },
+    {
+      "headline": "Strength training helps people keep muscle while using weight-loss medicines",
+      "summary": "A trial of 120 adults aged 50 to 70 in Australia found that people taking tirzepatide lost about 22 kilograms on average over 40 weeks, whether or not they lifted weights. Those who did three supervised strength sessions a week lost less lean tissue (3.6 kilograms compared with 4.7) and gained strength, while the group that kept to usual activity lost strength. Blood pressure, blood sugar and cholesterol improved similarly in both groups. The authors say two or three strength sessions a week can help protect independence during rapid weight loss.",
+      "attribution": "Richard Metcalfe and Graeme Carrick-Ranson, The Conversation. CC BY-ND."
+    },
+    {
+      "headline": "A one-time gene treatment offers a sliver of sight to people with inherited blindness",
+      "summary": "In a small trial, some people who could see no more than a hand moving in front of the eye became better at finding objects after a gene injection and training with special goggles. The approach, called optogenetics, gives surviving retinal nerve cells a gene for a light-sensitive protein. A related treatment that works in everyday light, known as Mogenry, is under review by the U.S. Food and Drug Administration, with a decision expected by mid-2027. Gains remain modest, follow-up is still limited, and the therapy is not expected to restore ordinary vision soon.",
+      "attribution": "Merve Sen and Marius Ueffing, The Conversation. CC BY-ND."
+    },
+    {
+      "headline": "A cargo craft carries a new space garden and health experiments toward the station",
+      "summary": "Northrop Grumman's Cygnus XL spacecraft lifted off on 29 November with about 11,000 pounds of supplies and science for the International Space Station, including Ohalo III, a prototype chamber for growing crops in microgravity. The chamber will test water delivery and growing volume to inform food systems for future Moon and Mars missions, and possibly indoor farming on Earth. Other investigations heading to orbit include work on drug delivery for cancer and osteoarthritis, muscle loss, radiation sensing, and miniature lab-grown brain models for long-duration health research.",
+      "attribution": "NASA. Public domain."
+    },
+    {
+      "headline": "Sulfur dioxide emissions have fallen by about 94% from their peaks in the US and EU",
+      "summary": "Sulfur dioxide, a leading cause of acid rain and a harmful air pollutant, has dropped dramatically in the United States and the European Union, by around 94% from historic highs. The decline came from chimney scrubbers that capture the gas, lower-sulfur coal, and less coal burning overall. Global emissions have also fallen, though they are still rising in some countries, including India and Indonesia. The shift helps explain why acid rain, once a dominant environmental concern, is now much less often in the news in those regions.",
+      "attribution": "Esteban Ortiz-Ospina, Our World in Data. CC BY."
     }
   ]
 }
