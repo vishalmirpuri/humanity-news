@@ -1,691 +1,71 @@
 {
   "title": "1HeartBeat - Humanity",
-  "date": "2026-12-15",
+  "date": "2026-12-16",
   "items": [
     {
-      "headline": "A Cape Town children's hospital is inviting the public to support its care of fragile young patients",
-      "summary": "St Joseph's Children's Hospital in Cape Town is asking individuals, families and businesses to support its festive giving campaign for children who need specialised care after leaving acute hospitals. The hospital gives free post-acute care to children up to 17 and a half, with stays averaging 158 days, and cared for 297 children in 2025/26. Supporters can give monthly or make a one-time Christmas gift.",
+      "headline": "Baton Rouge children will get to pick their own toys at a free Santa giveaway next week",
+      "summary": "Baton Rouge City Constable Terrica Williams and the labourers' union LIUNA Local 99 are preparing the eighth yearly Christmas with Santa Toy Giveaway, with help from Walmart, Toys for Tots, Coca-Cola and other local partners. The free event is set for Monday, 21 December, at 2 p.m. at the Laborers Union Hall on Government Street. Children must come with a parent, and each one chooses a toy while supplies last.",
+      "source": "Community Reported"
+    },
+    {
+      "headline": "A Baton Rouge councilwoman has lined up neighbourhood caroling and a Santa breakfast for local families",
+      "summary": "Metro Councilwoman Twahna P. Harris is organising two holiday gatherings in Baton Rouge. Community Christmas caroling is planned for Thursday, 17 December, from 5:30 to 6:30 p.m. at the Walmart Supercenter on College Drive, and everyone is welcome. With the MLK Community Center, she is also holding Breakfast with Santa on Monday, 21 December, from 10 a.m. to noon at Capitol Elementary School.",
+      "source": "Community Reported"
+    },
+    {
+      "headline": "Monessen firefighters teamed up with a family centre to collect new toys for local children",
+      "summary": "Monessen Fire Department No. 1 and the SPHS Monessen Family Center held their yearly Stuff the Fire Truck collection on Tuesday at the downtown fire station in Pennsylvania. People brought new toys for local children, and visitors were offered hot dogs, cocoa and a chance to meet Santa. Local youngsters, including an 11-year-old from McKeesport and a four-year-old from Monessen, joined in.",
+      "source": "Community Reported"
+    },
+    {
+      "headline": "Snowmobile crews made a 40-mile round trip to reach a sick patient at a remote Cascade home",
+      "summary": "On Monday, paramedics and EMTs from Cascade Medical in Leavenworth, Washington, joined Lake Wenatchee Fire & Rescue on a medical call at a home near Lake Wenatchee that can only be reached by snowmobile. The crews covered more than 40 miles there and back through cold, snow and fallen trees. They used a Snowbulance, an enclosed rescue sled on skis that is towed behind a snowmobile to keep a patient stable.",
+      "source": "Community Reported"
+    },
+    {
+      "headline": "A child's holiday wish to see New York is coming true through a Make-A-Wish partnership",
+      "summary": "Make-A-Wish Nevada and MGM Resorts worked together to grant Noah's wish to see New York at the holidays. Staff at the New York-New York hotel in Las Vegas formed a cheering tunnel for Noah and his family before revealing that they were going to New York. Noah said he wants to try New York pizza first, and the family also plans to visit Rockefeller Center and the Statue of Liberty.",
+      "source": "Community Reported"
+    },
+    {
+      "headline": "A Raiders linebacker's charity handed out 100 grocery boxes to Las Vegas families",
+      "summary": "The Kind Hearts 4 Life Foundation, run by Las Vegas Raiders linebacker Nakobe Dean, worked with Mercy Chefs and LV Reach to give 100 boxes of groceries to families in need. Each box holds roughly 50 meals and comes with recipe cards. The aim is to help families keep food on the table through the holidays.",
+      "source": "Community Reported"
+    },
+    {
+      "headline": "Las Vegas Raiders players surprised fourth graders with a story time to celebrate reading",
+      "summary": "Several Las Vegas Raiders players left practice to read to fourth graders at Ortwein Elementary School. The visit marked Lil' Raiders Rusher Reads, a literacy contest in which elementary schools compete to log the most reading minutes. The leading schools in each of the Clark County School District's three regions win a Raiders celebration, and the campaign supports district goals to raise early literacy.",
+      "source": "Community Reported"
+    },
+    {
+      "headline": "An anonymous donor will match gifts to a Bermuda ocean institute's yearly appeal, up to $10,000",
+      "summary": "The Bermuda Underwater Exploration Institute said an anonymous donor has pledged to match donations to its 2026 Wave for Change Annual Appeal dollar for dollar, up to $10,000. Gifts made this month will be doubled to support the institute's ocean education, outreach and exploration work. BUEI is one of the island's largest providers of environmental education and delivered more than 30,000 hours of programmes in 2025.",
+      "source": "Community Reported"
+    },
+    {
+      "headline": "Santa Clarita's senior centre is honoured statewide for the way it supports caregivers",
+      "summary": "The Santa Clarita Valley Senior Center has been given the 2026 Caregiving Change Maker Award by the California Association of Area Agencies on Aging. The award goes to organisations that support caregivers, older adults and people with disabilities. The centre's caregiver programmes, including family caregiver support, in-home care and an adult day programme for people with Alzheimer's, served more than 8,200 local families last year.",
+      "source": "Community Reported"
+    },
+    {
+      "headline": "A Terre Haute warming centre stayed open longer as cold weather lingered",
+      "summary": "The Lotus Center warming centre in Terre Haute, Indiana, extended its hours on Monday, 14 December, because the cold weather continued. It opened at 1 p.m. that day and was due to close at 10 a.m. on Wednesday, 16 December. City buses serve the centre on Elm Street, which people can reach by the East Wabash Line during the day and the Northwest Evening Line at night.",
+      "source": "Community Reported"
+    },
+    {
+      "headline": "Gainesville opened overnight cold-weather shelters for four nights of freezing temperatures",
+      "summary": "The City of Gainesville, Florida, switched on its Cold Night Shelter Program from Tuesday, 15 December, through Friday, 18 December, as overnight lows were forecast to drop below 45 degrees. Adults can stay overnight at GRACE Marketplace from 7 p.m. to 7 a.m. Children under 18 and the family members with them can shelter at Shalom House, now in a new permanent location, during the same hours.",
+      "source": "Community Reported"
+    },
+    {
+      "headline": "Hundreds of Las Vegas families enjoyed a holiday festival with free food, Santa photos and new bikes",
+      "summary": "Clark County Commissioner Justin Jones hosted the fourth yearly \"A Holiday to Remember\" festival at Roundy Elementary School in Las Vegas on Saturday, 12 December, the last holiday event of his term. About 650 children and 450 adults attended, with free food, a DJ, photos with Santa, inflatables and circus acts. Children made ornaments and stockings, every guest left with a toy, and more than 100 new bikes were handed out.",
       "source": "Community Reported"
     },
     {
       "headline": "Young Londoners helped win funding that is paying for therapy for peers in crisis",
       "summary": "The Brent Centre for Young People in north London received $100,000 (£78,000) from the Born This Way Foundation’s Kindness in Community Fund, after members of its youth panel spotted the opportunity and helped prepare the application. Almost a year into the programme, the grant has paid for about 2,000 specialist therapy sessions for 80 young people experiencing suicidal thoughts and self-harm, plus sessions to help their families support them. The funding also helped the charity secure further grants as it tries to reach more young people.",
       "source": "Positive News"
-    },
-    {
-      "headline": "A Pennsylvania Salvation Army chapter still needs $20,000 to meet its kettle goal",
-      "summary": "The Mon Valley Salvation Army in Pennsylvania is trying to raise another $20,000 to reach its $60,000 Red Kettle goal by Christmas Eve, with about two-thirds collected so far. Donations are ahead of last year, but requests for help have grown, especially from families seeking Christmas gifts and help with rent and electricity. The Angel Tree programme helped more than 240 children last year and is expected to serve more than 325 this year.",
-      "source": "Community Reported"
-    },
-    {
-      "headline": "Mon Valley meal delivery programmes are looking for volunteer drivers",
-      "summary": "Home-delivered meal programmes in Pennsylvania's Mon Valley are looking for volunteers who can spare a couple of hours a week to bring food to seniors and others who have trouble leaving home. The McKeesport programme runs seven routes, delivering five meals four days a week across seven communities. For some clients the visit is one of the few times they see a friendly face.",
-      "source": "Community Reported"
-    },
-    {
-      "headline": "Seattle theatre passes its emergency fundraising target with help from Microsoft and loyal supporters",
-      "summary": "The 5th Avenue Theatre Company in Seattle raised $2.7 million, beating the $2.5 million emergency goal it had set for 1 December. Microsoft gave $1 million, and a long-serving board member and family pledged $4 million over four years. The nonprofit, which employs more than 700 local arts workers and runs education programmes reaching about 30,000 young people a year, has struggled financially since the pandemic.",
-      "source": "Community Reported"
-    },
-    {
-      "headline": "A Jacksonville couple took in a stranded motorist whose car stalled in floodwater",
-      "summary": "During heavy rain on the morning of 14 December, Aida Diop drove into standing water on Challen Avenue near Avondale in Jacksonville and her car stalled. While she waited for help, a couple took her in. She had switched to the side street on her commute instead of taking Interstate 10.",
-      "source": "Community Reported"
-    },
-    {
-      "headline": "A Bermuda health provider will give 100 Christmas turkeys to its patients",
-      "summary": "Bermuda HealthCare Services will hand out 100 Christmas turkeys to its patients on 19 December, in its 14th yearly turkey giveaway. The tradition began when the provider and Brown-Darrell Clinic gave up their staff Christmas party to give back to the community, and it has provided more than 1,000 turkeys over the years. Its founder said the giveaway is a way to show appreciation to patients and help families under financial pressure.",
-      "source": "Community Reported"
-    },
-    {
-      "headline": "A long-running Tucson toy drive is short of gifts before its Christmas celebration",
-      "summary": "Ramon's Miracle on 31st Street, a Tucson toy drive that began in 1970, does not have enough donations ahead of its 56th Christmas celebration on 20 December. Organisers expect more than 10,000 children and link the shortfall to the financial strain many families are under. The event is now run by the founder's son, and volunteers worry there may not be enough toys.",
-      "source": "Community Reported"
-    },
-    {
-      "headline": "A Yonkers family charity is looking for volunteers to read one-on-one with elementary pupils",
-      "summary": "Family Service Society of Yonkers wants after-school reading buddies to help elementary-age children at selected schools in Yonkers and Port Chester build their reading skills. Volunteers meet a matched student once a week on a Monday, Tuesday or Wednesday afternoon, with reading materials and worksheets provided. Students, retirees and older adults are especially encouraged to take part.",
-      "source": "Community Reported"
-    },
-    {
-      "headline": "A free laundromat run by a Glendale school district has new washers and dryers",
-      "summary": "The free laundromat at the Glendale Elementary School District's System of Care Center in Arizona has received new washers and dryers that speed up laundry. It is open to anyone in the community, and visitors can also pick up a food box, get a haircut and get help with housing and benefit applications. Since 2023 the partnership has provided 19,906 free loads of laundry and 590 haircuts.",
-      "source": "Community Reported"
-    },
-    {
-      "headline": "A Joplin shelter is asking neighbours for gloves, scarves and other winter supplies",
-      "summary": "Souls Harbor in Joplin, Missouri, is asking for donations of winter supplies as cold and snow arrive. Its executive director said men's gloves and scarves are among the most urgent needs, although the shelter already has some winter clothing. She described the relief on people's faces when they receive the items.",
-      "source": "Community Reported"
-    },
-    {
-      "headline": "Hundreds of donated coats and gifts reached families at a Southfield elementary school",
-      "summary": "Stevenson Elementary School in Southfield, Michigan, handed out hundreds of donated coats and gifts to students and families during holiday celebrations on 14 December. A local jeweller, Tappers Jewelry, supplied the new coats, and community partners including Henry Ford Providence provided gifts for dozens of families. A neighbour who brought gifts said she wanted the children to feel cared for.",
-      "source": "Community Reported"
-    },
-    {
-      "headline": "New Jersey hockey players planned holiday visits to hospital patients across the state",
-      "summary": "Current and former New Jersey Devils players and staff were scheduled to visit RWJBarnabas Health hospitals around New Jersey on 14 December. The visits were due to include children's, cancer, orthopaedic and cardiac rehabilitation wards, with players handing out gifts and spending time with patients and staff. Planned stops included Newark Beth Israel Medical Center and the Jack & Sheryl Morris Cancer Center in New Brunswick.",
-      "source": "Community Reported"
-    },
-    {
-      "headline": "Bakersfield firefighters collected toys from the public for Christmas Eve deliveries",
-      "summary": "The Bakersfield Fire Department held its yearly toy drive at Fire Station 1 in downtown Bakersfield on the weekend of 13 December. Families dropped off new, unwrapped gifts and could have photos taken with Santa, and firefighters will deliver the toys to children in need on Christmas Eve. The 41-year-old programme relied on donations from the community rather than business sponsors for the first time this year.",
-      "source": "Community Reported"
-    },
-    {
-      "headline": "University at Albany students gave about 300 toys and hygiene items to a children's services agency",
-      "summary": "Students at the University at Albany donated roughly 300 toys and hygiene products to Northern Rivers Family of Services on 14 December. The gifts will go to children served by two of its member agencies, the Northeast Parent & Child Society and Parsons Child & Family Center. Northern Rivers expects its holiday giving programme to provide about 6,000 gifts, including gifts for 1,400 children.",
-      "source": "Community Reported"
-    },
-    {
-      "headline": "A Medicine Hat pub cooked 395 Christmas dinners for people who use a local food hub",
-      "summary": "Rossco's Pub and Wing House in Medicine Hat prepared 395 homemade Christmas dinners for people who use the Root Cellar Food & Wellness Hub. It is the tenth year in a row the restaurant has donated the holiday meals, a tradition inspired by the owner's grandmother, who believed everyone should have a hot turkey dinner. The cooking took 30 turkeys, 20 hams and hundreds of pounds of potatoes, stuffing and vegetables.",
-      "source": "Community Reported"
-    },
-    {
-      "headline": "Jacksonville's Toys for Tots campaign is tens of thousands of gifts short of its goal",
-      "summary": "The Jacksonville Toys for Tots campaign is packing gifts for thousands of families before a 20 December deadline, but its coordinator says it is 30,000 to 35,000 gifts short of its goal. He blamed the economy for donations being harder to collect than in past years. So far 1,800 bags of gifts have been packed and 1,400 more still need filling, and the campaign has served more than 30,000 children this season.",
-      "source": "Community Reported"
-    },
-    {
-      "headline": "A Columbia online academy opened a free shop of books, clothes and toys for families",
-      "summary": "Carolus Online Academy in Columbia held a free shopping day on 14 December, offering books, clothes and toys to anyone who came. Its executive director said the aim was to ease holiday pressure on families, even if only for a day. The same report noted volunteers packing non-perishable food boxes in nearby Irmo for police to deliver to people in need.",
-      "source": "Community Reported"
-    },
-    {
-      "headline": "A Weyburn business gave $5,000 to the local Salvation Army's Christmas work",
-      "summary": "Kater Services Ltd. donated $5,000 to the Salvation Army in Weyburn, Saskatchewan, continuing a tradition of supporting the community. The Salvation Army is preparing to help nearly 200 families who applied for its Christmas assistance programme this year. Its Christmas fundraising goal is $146,000, and it is looking for volunteers to staff donation kettles after a shortage earlier in the month.",
-      "source": "Community Reported"
-    },
-    {
-      "headline": "A Steelers player took Pittsburgh children on a Christmas shopping spree",
-      "summary": "Pittsburgh Steelers defensive lineman Sebastian Joseph-Day hosted a Christmas shopping trip for local children at a Walmart on 11 December. Each child received $500, paid for with a combined $11,800 from the Joseph-Day Foundation and Walmart. The player said giving back to the community matters most to him and credited his parents with teaching him to share his blessings.",
-      "source": "Community Reported"
-    },
-    {
-      "headline": "A Bangor ministry still needs sponsors for 22 families before Christmas",
-      "summary": "Manna Ministries in Bangor, which has supported people on fixed incomes for more than 36 years, is asking the public for help before Christmas. People can adopt a family by taking a gift tag from a tree and buying warm clothing such as boots, hats and jackets. The ministry's director said 22 families were still without sponsors ahead of gift distribution on 22 December.",
-      "source": "Community Reported"
-    },
-    {
-      "headline": "A nine-year-old in York is collecting food and supplies for older neighbours",
-      "summary": "Nine-year-old Ryder Hitz is gathering toiletries, paper goods and food for seniors in York through a Giving Tree set up at Hitz Towing. Donations will be accepted there until 22 December.",
-      "source": "Community Reported"
-    },
-    {
-      "headline": "Bowling Green donors raised more than $34,000 in a day for teenagers' Christmas gifts",
-      "summary": "Community members gave more than $17,200 to Teen Angel in Bowling Green on 4 December, and a local law firm matched every dollar, for a one-day total above $34,000. The programme began because some gift programmes stopped at age 12, and it aims to provide presents for teenagers. Organisers said it was the programme's best year yet.",
-      "source": "Community Reported"
-    },
-    {
-      "headline": "Volunteers restoring donated bikes for a relief charity are close to 1,000",
-      "summary": "Volunteers with Orphan Grain Train in Grand Island had restored 989 donated bicycles as of 14 December and expected to reach 1,000 this week. One of the volunteers is a retired bike shop owner. The charity ships goods to people in 74 countries and 40 states.",
-      "source": "Community Reported"
-    },
-    {
-      "headline": "Boise residents made about 20,000 seed bombs to help restore burned foothills",
-      "summary": "Students, nonprofit groups and other Boise residents made around 20,000 handmade seed bombs to help restore burned parts of the Boise Foothills that are hard to reach safely. The balls of clay, nutrients and native grass, wildflower and shrub seeds can be thrown into areas people cannot easily enter. They became available for pickup at the Jim Hall Foothills Learning Center from 15 December.",
-      "source": "Community Reported"
-    },
-    {
-      "headline": "Phillies Charities honoured 30 local nonprofits with $40,000 grants each",
-      "summary": "Phillies Charities, the charitable arm of the Philadelphia Phillies, celebrated its 2026 Community Heroes at a holiday reception at Citizens Bank Park on 10 December. Thirty local nonprofits were chosen by front office staff for providing vital support to people in need, and each received a $40,000 grant. The charity awarded more than $4.8 million in grants overall in 2026.",
-      "source": "Community Reported"
-    },
-    {
-      "headline": "An Indianapolis neighbourhood centre provided Christmas gifts for 339 families",
-      "summary": "Mary Rigg Neighborhood Center in Indianapolis provided Christmas gifts for 339 families, nearly 900 children, this December. The gifts included toys, blankets and winter clothing, and families also received a holiday meal box and a food gift card. The centre is supporting about 200 more families than it did last year.",
-      "source": "Community Reported"
-    },
-    {
-      "headline": "A former Giants pitcher and the team mascot brought gifts to young patients in Oakland",
-      "summary": "Former San Francisco Giants pitcher Sergio Romo and the mascot Lou Seal visited UCSF Benioff Children's Hospital in Oakland in the week of 7 December. They handed out signed hats, cards and baseballs and posed for photos with patients and their families.",
-      "source": "Community Reported"
-    },
-    {
-      "headline": "A Massachusetts teenager delivered Christmas gifts to 60 children in foster care",
-      "summary": "Seventeen-year-old Johnny Manosh delivered Christmas gifts to 60 children in the Boys Town New England system on 14 December. He organised the drive as his high school graduation project and said he wanted to give back to the organisation that gave him a second chance. Johnny himself entered foster care with Boys Town.",
-      "source": "Community Reported"
-    },
-    {
-      "headline": "More than 500 Albuquerque middle schoolers picked out new shoes at a giveaway",
-      "summary": "A community programme run by an Albuquerque television station gave new shoes to more than 500 students at Truman Middle School on 14 December. Students chose their own pairs and also received bags, socks, snacks and a book. Since 2015 the programme has given away more than 35,000 pairs of shoes.",
-      "source": "Community Reported"
-    },
-    {
-      "headline": "Lethbridge hockey players delivered teddy bears and toques to a hospital",
-      "summary": "Players from the Lethbridge Hurricanes visited Chinook Regional Hospital on 14 December to drop off teddy bears and toques donated at the team's yearly toss. Fans had thrown more than 4,700 teddy bears onto the ice and just under 1,000 toques were collected. The team's captain spoke about the players giving back to the community.",
-      "source": "Community Reported"
-    },
-    {
-      "headline": "Greenville firefighters opened their station so social workers could choose gifts for families",
-      "summary": "Greenville Fire and Rescue held its yearly Operation Santa Claus at Station 6 on 14 December, where social workers picked out toys and essential items for the families they serve. The event has run for more than 25 years and helps dozens of families. It began after fire crews met families in need on calls, including some who had lost their homes to fire.",
-      "source": "Community Reported"
-    },
-    {
-      "headline": "A three-year-old Las Vegas girl with leukemia had her Disneyland wish granted",
-      "summary": "Make-A-Wish Nevada granted a trip to Disneyland to Olivia, a three-year-old from Las Vegas who was diagnosed with leukemia in 2025. During the visit she saw the castles and met Minnie Mouse and Disney princesses. A Las Vegas television station featured her wish in its weekly Make-A-Wish segment.",
-      "source": "Community Reported"
-    },
-    {
-      "headline": "A Louisville company's Santa costume contest raised more than $27,000 for a children's charity",
-      "summary": "Employees at Zeon Chemicals in Louisville raised $27,484.48 for Jude's Jingle Tree through the company's yearly Santa costume contest. Staff vote on which colleague should dress as Santa around the office, and the company matches the amount raised.",
-      "source": "Community Reported"
-    },
-    {
-      "headline": "A renovated home was dedicated to the widow of an Iowa soldier a year after his death",
-      "summary": "Iowa Homes for Heroes held a dedication on 14 December at the renovated home of Arianna Howard, widow of Iowa National Guard Staff Sgt. Nate Howard, a year after he was killed in Syria. What began as a request to replace the windows grew into a full makeover of the house. She chose to keep the layout largely as it was while updating features such as the cabinets.",
-      "source": "Community Reported"
-    },
-    {
-      "headline": "A Binghamton service club bought more than $6,000 in Christmas gifts for children",
-      "summary": "The Binghamton Sertoma Club spent more than $6,000 on Christmas presents for children at the Boys & Girls Club of Binghamton through its yearly Adopt-a-Family programme. About 15 volunteers shopped for toys, clothing and shoes from the children's wish lists, and 15 to 20 volunteers wrapped the gifts on 14 December.",
-      "source": "Community Reported"
-    },
-    {
-      "headline": "Columbia's Salvation Army needs hundreds more bell ringers before Christmas Eve",
-      "summary": "The Salvation Army in Columbia said on 14 December that it needs to sign up 500 paid and volunteer bell ringers by Christmas Eve for its Red Kettle campaign. Some kettles outside stores have been sitting unstaffed. Three high school honour society members volunteered to ring bells at one Hy-Vee store.",
-      "source": "Community Reported"
-    },
-    {
-      "headline": "A Rochester seniors' programme held a holiday gathering focused on family support",
-      "summary": "Rochester Regional Health's ElderONE programme hosted a holiday celebration in Irondequoit on 14 December, highlighting ways families can support older relatives with mobility or memory problems. The event included music and tips from care staff, and gave seniors a chance to get out and spend time with peers. A social worker said daily support and transport make a big difference for older adults.",
-      "source": "Community Reported"
-    },
-    {
-      "headline": "Art college staff donated more than 300 Christmas gifts to a Savannah mission",
-      "summary": "The SCAD SERVE initiative at the Savannah College of Art and Design donated more than 300 Christmas gifts to Union Mission's Parker's House. Parents had listed what their children wanted on an Amazon wish list, and college employees bought the items. The mission says the gifts are helping more than 160 children this year.",
-      "source": "Community Reported"
-    },
-    {
-      "headline": "A Spurs guard put $35,000 toward groceries for families on San Antonio's East Side",
-      "summary": "San Antonio Spurs guard De'Aaron Fox and his foundation contributed $35,000 toward groceries for families at a holiday giveaway at an H-E-B store on the city's East Side. Fox, joined by his wife Recee and their children, spoke with shoppers at the event.",
-      "source": "Community Reported"
-    },
-    {
-      "headline": "A Las Vegas domestic violence centre will stay open on Christmas and New Year's Day",
-      "summary": "SafeNest will keep its One Safe Place campus in Las Vegas open on Christmas Eve, Christmas Day and New Year's Day so people facing domestic and sexual violence can get help. Walk-in services from 8 a.m. to noon will include safety planning, shelter help, transport assistance, help filing restraining orders and a food pantry. The campus has served more than 200 families since it opened in October.",
-      "source": "Community Reported"
-    },
-    {
-      "headline": "A Cornwall museum hosted an outdoor visit with Santa for families on a kids' shopping day",
-      "summary": "The Cornwall Community Museum held its second outdoor Santa meet-and-greet on 12 December with the Agapè Centre, whose Kids Shopping Day is in its third year. About 100 people stopped by despite temperatures of -4 C, and families could take their own photos with Santa. The museum's senior curator said it wants to give back to the community.",
-      "source": "Community Reported"
-    },
-    {
-      "headline": "Oklahoma water association staff spent a morning volunteering at a Moore food bank",
-      "summary": "Employees of the Oklahoma Rural Water Association volunteered at the Regional Food Bank of Oklahoma's centre in Moore on the morning of 11 December. They sorted fresh produce, stocked shelves and organised food for distribution to Oklahoma families in need. The association described the Christmas-season effort as part of fighting hunger.",
-      "source": "Community Reported"
-    },
-    {
-      "headline": "Kansas City's mayor and city workers wrapped gifts for about 90 families",
-      "summary": "Kansas City Mayor Lucas and city employees wrapped gifts at police headquarters on 14 December through the Mayor's Christmas Tree Fund. Police officers and staff from the fire department, human resources and parks joined the mayor and United Way. The gifts, chosen from families' wish lists, were to be delivered to a child development centre on Prospect Avenue.",
-      "source": "Community Reported"
-    },
-    {
-      "headline": "Somerset County detectives brought Santa and presents to families at a cancer centre",
-      "summary": "Detectives from the Somerset County Prosecutor's Office accompanied Santa on a visit to the Steeplechase Cancer Center at Robert Wood Johnson University Hospital Somerset. Santa arrived in the office's heavy-duty SWAT vehicle, which also carried presents for patients' children and grandchildren. The visit continues a tradition that began 14 years ago.",
-      "source": "Community Reported"
-    },
-    {
-      "headline": "Salinas marked 75 years of a shopping trip that gives children money for winter clothes",
-      "summary": "Northridge Mall in Salinas hosted the 75th Children's Shopping Tour on 14 December, pairing 300 children with chaperones and giving each $125 to buy winter clothing. Organisers said the holidays are hard for many families because of extra costs, and they plan to include 400 children next year.",
-      "source": "Community Reported"
-    },
-    {
-      "headline": "El Paso partners delivered holiday gifts to cancer patients in treatment",
-      "summary": "Several El Paso groups, including a student service club, a grocery foundation, a restaurant and a car dealer, joined the Estela Casas Cancer Foundation to give holiday gifts to patients at Texas Oncology. Students from Northwest Early College High School delivered stockings of encouragement to people undergoing treatment. The car dealer also gave $10,000 to the Texas Oncology Foundation for patient transport and other needs.",
-      "source": "Community Reported"
-    },
-    {
-      "headline": "A Racine home-care provider delivered hundreds of holiday gifts to veterans",
-      "summary": "Senior Helpers in Racine collected 326 holiday gifts this year and delivered hundreds of them to Veterans Outreach of Wisconsin on 14 December. The drive is in its fifth year and has given out more than 1,000 gifts since it began. The company, which provides in-home care for seniors, said the drive extends that care to older adults and veterans at the holidays.",
-      "source": "Community Reported"
-    },
-    {
-      "headline": "Saanich middle schoolers and police filled a cruiser with donations for Christmas hampers",
-      "summary": "Students at Colquitz Middle School and Saanich Police collected donations on 14 December in a drive that supports Christmas hampers for local families through the Burnside Gorge Community Centre. Students in grades 6 to 8 carried non-perishable food and toys to the police car. Police noted a partnership with the school that goes back about a decade.",
-      "source": "Community Reported"
-    },
-    {
-      "headline": "Asheville's 34th Christmas Jam raised money for housing and community groups",
-      "summary": "The 34th Christmas Jam presented by Warren Haynes took place on 12 December at an arena in Asheville, North Carolina, with proceeds going to Asheville Area Habitat for Humanity and BeLoved Asheville. The newly elected mayor thanked Haynes from the stage. The night ended with a tribute set to Bobby Weir.",
-      "source": "Community Reported"
-    },
-    {
-      "headline": "A Raleigh coffee shop welcomed back the family whose baby was born in its parking lot",
-      "summary": "Dunkin' welcomed the family of baby Layla back on 14 December to celebrate her birth in the parking lot of its Raleigh shop and gave them gifts. Layla arrived in November, two weeks early, after labour progressed quickly on the drive to the hospital, and her father delivered her. Her mother received free coffee for a year.",
-      "source": "Community Reported"
-    },
-    {
-      "headline": "Temple firefighters delivered 600 winter coats to students at 15 schools",
-      "summary": "Temple Fire & Rescue, working with a local Walmart and the Temple Professional Firefighters Association, delivered 600 winter coats to students at 15 local schools as temperatures dropped. The firefighters' association added a donation that helped make the delivery possible. Schools receiving coats included Lakewood, Pirtle and Jefferson elementary schools.",
-      "source": "Community Reported"
-    },
-    {
-      "headline": "A Milwaukee holiday drive gathered 2,500 items for a neighbourhood pantry",
-      "summary": "Milwaukee's 2026 Holiday Drive collected 2,500 items, including food, toys, winter coats and toiletries, which will go to the Metcalfe Park People's Pantry for local families. The Brewers Community Foundation also gave the pantry $10,000. City and state leaders announced the final totals at City Hall on 14 December.",
-      "source": "Community Reported"
-    },
-    {
-      "headline": "Southwest Colorado donors gave a record $1 million on a regional giving day",
-      "summary": "Donors gave a record $1,038,453 during Southwest Colorado Gives Day, with 5,484 people taking part, the Community Foundation serving Southwest Colorado reported. Giving from five counties beat the 2025 total by more than $200,000, and $251,223 was given for flood recovery. A foundation staff member said the results show how much small, spread-out communities support local nonprofits.",
-      "source": "Community Reported"
-    },
-    {
-      "headline": "A Corvallis-area homeless response office rehoused 127 people in its first 18 months",
-      "summary": "The Coordinated Homeless Response Office, run jointly by Benton County, the City of Corvallis and Community Services Consortium in Oregon, rehoused 58 households, 127 people in all, over its first 18 months. Fifty-five of those rehoused were children. Staff built relationships with 16 property managers and sometimes moved households out before an eviction was filed.",
-      "source": "Community Reported"
-    },
-    {
-      "headline": "Campbell River ATV riders collected toys for the Salvation Army",
-      "summary": "The Campbell River ATV Club held a charity toy run at the Pye Mountain Recreation Site on 13 December, with 11 machines and about 15 to 17 riders taking part. The toys were delivered to the Campbell River Salvation Army the next day. An organiser said the club wanted to restart its activities after a difficult couple of years.",
-      "source": "Community Reported"
-    },
-    {
-      "headline": "A British presenter is backing a Christmas campaign for homeless LGBTQ+ young people",
-      "summary": "Radio and television presenter Dean McCullough is supporting the Christmas campaign of akt, a charity for young LGBTQ+ people experiencing homelessness. He said he has been homeless twice himself and is one of 18 public figures backing the appeal. The charity said 845 young people sought its help in 2025/26, up from 692 the year before.",
-      "source": "Community Reported"
-    },
-    {
-      "headline": "Groups in Bangladesh handed out blankets to at least 50 poor women",
-      "summary": "Organisations in Bangladesh distributed blankets to at least 50 poor women and women farmers as a tribute to Fidel Castro. The donation was organised by a local outlet in Keraniganj near Dhaka together with two solidarity groups.",
-      "source": "Community Reported"
-    },
-    {
-      "headline": "A phone company delivered $5,000 in art supplies to a Logan nonprofit",
-      "summary": "T-Mobile delivered a semi-truck load of art supplies worth $5,000 to Jump the Moon in Logan on 14 December. The gift is part of a company programme in which local employees drop off items that nonprofits have wished for, with donations planned for 60 nonprofits over two weeks.",
-      "source": "Community Reported"
-    },
-    {
-      "headline": "An airline's Santa visit brought gifts and laptops to 12 northern Ontario communities",
-      "summary": "Wasaya Airways took its yearly Santa Run to 12 communities it serves in Northern Ontario, finishing on 11 December. Two partner organisations donated refurbished laptops to schools in remote First Nations during the visits. A school principal in Pikangikum spoke about the visit and the school's plans for electronic devices.",
-      "source": "Community Reported"
-    },
-    {
-      "headline": "Knights of Columbus reached two million coats given to children",
-      "summary": "The Knights of Columbus gave 1,000 winter coats to students at four Catholic schools in the Bronx on 11 December. The distribution marked a milestone for its Coats for Kids programme, which the organisation says has now given two million coats to children across North America.",
-      "source": "Community Reported"
-    },
-    {
-      "headline": "St. Joseph first responders took 543 children Christmas shopping",
-      "summary": "Local police, fire and medical agencies in St. Joseph, Missouri, held their yearly Holiday with a Hero event at a Walmart on 12 December. A total of 543 children, 470 from St. Joseph and 73 from Cameron, had a Christmas shopping trip, each with a spending budget.",
-      "source": "Community Reported"
-    },
-    {
-      "headline": "The New Orleans Saints brought holiday gifts and supplies to a Baton Rouge youth shelter",
-      "summary": "Representatives of the New Orleans Saints visited the Youth Oasis in Baton Rouge on 14 December to deliver holiday gifts and essential supplies. The visit was part of owner Gayle Benson's yearly Month of Giving and included a meal for families and staff. The items were chosen together with the shelter.",
-      "source": "Community Reported"
-    },
-    {
-      "headline": "Austin police officers joined 220 elementary students on a holiday shopping trip",
-      "summary": "On 14 December, 220 students from 10 Austin elementary schools shopped for holiday gifts alongside Austin police officers at the yearly Shop with a Cop event run by Amigos en Azul. Each child received $150 to buy presents for family members. Amigos en Azul has run the programme with the police department since the group was founded in 1982.",
-      "source": "Community Reported"
-    },
-    {
-      "headline": "A 13-year-old with rare illnesses is raising money for a new Ronald McDonald House in Boston",
-      "summary": "Mason Sudnick, 13, of Agawam, Massachusetts, who has childhood osteoporosis and Fabry disease, is using social media, public speaking and fundraising to help build a new Ronald McDonald House in Boston. His effort is called the Mason Thomas Project.",
-      "source": "Community Reported"
-    },
-    {
-      "headline": "A Queens stadium's toy drive collected more than 1,500 toys for a community group",
-      "summary": "Forest Hills Stadium held a celebration on 14 December to close its fourth yearly holiday toy drive, which ran from 23 November to 13 December. The stadium's general manager said more than 1,500 toys had been collected, with a final count expected near 2,000. The toys go to Queens Community House to benefit people in its housing programmes.",
-      "source": "Community Reported"
-    },
-    {
-      "headline": "A football player's foundation surprised a student at each of Oshkosh's 17 schools",
-      "summary": "The Tyrese Haliburton Foundation surprised one student from each of the 17 schools in the Oshkosh Area School District with holiday gifts on 14 December. Students from an Oshkosh North community programme helped budget for, shop for and wrap the gifts. The foundation described the event as the start of its work giving back to the hometown.",
-      "source": "Community Reported"
-    },
-    {
-      "headline": "An anonymous Clarksville donor will match up to $25,000 for Habitat for Humanity",
-      "summary": "An anonymous donor in Clarksville, Tennessee, has offered to match donations to Habitat for Humanity of Montgomery County dollar for dollar, up to $25,000. Gifts must arrive by 31 January 2027 to qualify. The local affiliate hopes to build seven to nine homes in 2027, more than it has ever built in a single year.",
-      "source": "Community Reported"
-    },
-    {
-      "headline": "Sixty Tucson volunteers cooked 150 Thanksgiving meals for people in need",
-      "summary": "Sixty volunteers prepared 150 Thanksgiving meals at the first Kitchen of Kindness event in Tucson on 22 November, held at Chabad Tucson-Young Israel. The meals went out through four local programmes, including the city's Housing First Program and a men's shelter run by the Primavera Foundation. Organisers said they wanted to help people facing food insecurity both inside and outside the Jewish community.",
-      "source": "Community Reported"
-    },
-    {
-      "headline": "A Brockton holiday gala is expected to raise about $15,600 for youth summer jobs",
-      "summary": "The City of Brockton held a black-tie holiday gala at City Hall that is estimated to net $15,648 for the mayor's youth summer jobs programme if all pledges are paid. The mayor said ticket sales, donations and sponsorships covered the event, with no taxpayer money used.",
-      "source": "Community Reported"
-    },
-    {
-      "headline": "Every gift tag for Moose Jaw seniors was claimed this Christmas",
-      "summary": "All the wish tags in Moose Jaw's 2026 Christmas Spirit for Seniors campaign have been taken, the organiser announced on 11 December. More than 500 local seniors are included this year, and a local pharmacy hosted the campaign for the first time. The organiser created it in memory of her brother, whose birthday was Christmas Eve and who loved spending time with seniors.",
-      "source": "Community Reported"
-    },
-    {
-      "headline": "Nearly 100 Blacksburg volunteers bought gifts from a police Angel Tree",
-      "summary": "The Blacksburg Police Department brought together nearly 100 local volunteers who bought gifts from the station's Angel Tree. It was the third year of the department's Santa's Blue Helpers Angel Tree programme, organised by its community outreach officer.",
-      "source": "Community Reported"
-    },
-    {
-      "headline": "Thousands joined a Salinas park Christmas party where 200 donated bikes were raffled",
-      "summary": "Thousands of people attended the yearly Christmas in Closter Park event in Salinas on the weekend of 13 December. Organisers said the aim was to give back to the East Salinas community, and 200 donated bicycles were raffled off.",
-      "source": "Community Reported"
-    },
-    {
-      "headline": "A mobile comfort cart launched in Madison for families with babies in intensive care",
-      "summary": "Ronald McDonald House Madison and the Meriter Foundation launched the Heart Cart on 14 December, a mobile cart that brings comfort items and resources to parents and caregivers of babies in the neonatal intensive care unit at UnityPoint Health-Meriter. It is described as the first cart in Wisconsin designed only for these families.",
-      "source": "Community Reported"
-    },
-    {
-      "headline": "Volunteers delivered 2,500 pounds of fresh food to Tulsa domestic violence clients",
-      "summary": "Food On The Move and U.S. Pioneer provided 2,500 pounds of fresh food to clients of Domestic Violence Intervention Services in Tulsa ahead of the holidays. About 30 U.S. Pioneer employees volunteered to pack and hand out produce and protein last week. Organisers noted that survivors often leave their belongings behind when they flee.",
-      "source": "Community Reported"
-    },
-    {
-      "headline": "Idaho Falls volunteers built 50 skateboards in under an hour for Christmas gifts",
-      "summary": "More than 20 community members, joined by the owner of Cannon Skate Shop, built 50 skateboards in less than an hour in downtown Idaho Falls on 13 December. The boards are part of Skate for Idaho's Christmas programme, which gives them to families through the Salvation Army Angel Tree and Toys for Tots.",
-      "source": "Community Reported"
-    },
-    {
-      "headline": "A Montgomery TV station's toy drive filled its vault for 1,200 families",
-      "summary": "WAKA Action 8 News reported on 14 December that its 2026 Magical Christmas Toy Drive was a success and that its toy vault at a Montgomery shopping centre had been emptied. The donated toys are being loaded for the Salvation Army of Montgomery, which will distribute gifts to about 1,200 families. The drive has run for 13 years.",
-      "source": "Community Reported"
-    },
-    {
-      "headline": "A Bermuda sports club raised money for the Women's Resource Centre over the holidays",
-      "summary": "Storm Sports in Bermuda raised funds for the Women's Resource Centre through its festive Blizzard of Blessings initiative. Players, coaches, families and community supporters took part, along with partners Roseum Legal and Performance Rehab. The club said sport can strengthen communities and teach compassion and service.",
-      "source": "Community Reported"
-    },
-    {
-      "headline": "Miniature trees decorated by Bruins families are up for auction to support the team's foundation",
-      "summary": "The Boston Bruins Foundation is running its ninth Festival of Trees charity auction, offering miniature Christmas trees decorated by the wives, girlfriends and relatives of Bruins players. Bids can be placed online or by text until 18 December, and all proceeds go to the foundation. As of 14 December the highest bid was $3,200 for a tree decorated by David Pastrnak.",
-      "source": "Community Reported"
-    },
-    {
-      "headline": "Utica firefighters filled an ambulance with toy donations at the downtown tree lighting",
-      "summary": "Downtown Utica held its Christmas tree lighting celebration at Memorial Park on 12 December. Utica firefighters collected Toys for Tots donations, filling an ambulance, and a fire lieutenant said many people were still willing to give even if donations seemed lower than last year. The public library held a bake sale during the event.",
-      "source": "Community Reported"
-    },
-    {
-      "headline": "An Orillia library honoured a $3.1 million bequest shared among 10 local charities",
-      "summary": "The Orillia Public Library hosted a celebration on 3 December honouring the estate of Brenda Brett, who died in 2024 and left $3.1 million to 10 charities based in Orillia. About $600,000 of it went to the library. The chair of a local hospice board was among those who spoke.",
-      "source": "Community Reported"
-    },
-    {
-      "headline": "An Olympic bobsledder gave her $79,000 game show winnings to a Down syndrome charity",
-      "summary": "Six-time Olympic bobsled medallist Elana Meyers Taylor donated the $79,000 she won on an episode of The Weakest Link to GiGi's Playhouse, which supports people with Down syndrome and their families. The money will fund programmes at the nonprofit's centres. The episode aired in November and the gift was announced in December.",
-      "source": "Community Reported"
-    },
-    {
-      "headline": "Dothan bakers competed in a cake contest to support a Juneteenth museum",
-      "summary": "Fourteen bakers entered 26 cakes in The Great Cake-Off, a GivingTuesday fundraiser in Dothan, Alabama, for the Juneteenth African American Arts Museum and Repository. Holly Pelton of Ms. Bell's Bakery and Connie Bowman each won $250 as grand prize winners in the professional and amateur divisions.",
-      "source": "Community Reported"
-    },
-    {
-      "headline": "Tampa kids received more than 75 refurbished skateboards and a lesson",
-      "summary": "Boards for Bros and the Skatepark of Tampa gave more than 75 refurbished skateboards to children in Tampa's Belmont Heights neighbourhood on 6 December. Volunteers also taught the children skateboarding basics and showed tricks on a quarter pipe. The group gives boards to kids who cannot afford them.",
-      "source": "Community Reported"
-    },
-    {
-      "headline": "A Polk County organiser threw a Christmas party for local seniors",
-      "summary": "Melisa Marshall organised a Christmas party for seniors in Polk County, Florida, at the Lakeland Center, with Palm Medical Centers. She found sponsors and donors to supply a large table of gifts, including a table for grandparents. Marshall helps seniors throughout the year with gifts, meals and food pantries and says her faith motivates the work.",
-      "source": "Community Reported"
-    },
-    {
-      "headline": "Packers quarterback Jordan Love signed autographs to raise money for the Salvation Army",
-      "summary": "Green Bay Packers quarterback Jordan Love was scheduled to sign autographs at Lambeau Field on 14 December as a Salvation Army fundraiser. The signing was limited to the first 300 people, each giving at least $100, with proceeds helping families, seniors and people experiencing homelessness in the Green Bay area.",
-      "source": "Community Reported"
-    },
-    {
-      "headline": "The LA Kings gave gifts to 26 families through an adopt-a-family event",
-      "summary": "The LA Kings hosted their yearly Adopt-A-Family event for 26 families on 5 December, working with Children's Hospital Los Angeles and Holidays from the Heart. Players presented gifts and gift cards to the families after a home game. The team said the gifts are meant to ease holiday stress for the families.",
-      "source": "Community Reported"
-    },
-    {
-      "headline": "Six residents of a Huntsville rescue mission finished heavy equipment training",
-      "summary": "Six residents of the Downtown Rescue Mission in Huntsville completed the first heavy equipment operator training group run by Calhoun Community College in early December. The programme was free to participants, funded through the Alabama Community College System, and gave them industry credentials for construction and heavy equipment jobs.",
-      "source": "Community Reported"
-    },
-    {
-      "headline": "A Tulsa charity for young children received $5,000 in winter supplies",
-      "summary": "T-Mobile delivered $5,000 worth of winter supplies, including jackets, blankets, gloves and wipes, to Emergency Infant Services in Tulsa on 14 December. The charity provides basic necessities for babies and children up to age 5. The gift is one of more than 60 the company is making to nonprofits nationwide this holiday season.",
-      "source": "Community Reported"
-    },
-    {
-      "headline": "Central Oregon's Festival of Trees raised more than $260,000 for hospice care",
-      "summary": "ClearPath Healthcare's 43rd Festival of Trees raised more than $260,000 for hospice care in Central Oregon on 4 December at the Deschutes County Fair & Expo Center. That is $40,000 more than last year. At the sold-out gala, 454 guests bid on 36 decorated trees.",
-      "source": "Community Reported"
-    },
-    {
-      "headline": "A Las Vegas furniture store named 30 families to receive new furniture for the holidays",
-      "summary": "Walker Furniture named 30 Southern Nevada families as recipients of its 2026 Home for the Holidays programme at a reveal event at the Palms Casino Resort on 14 December. The programme, now in its 33rd year, furnishes families with brand-new furniture.",
-      "source": "Community Reported"
-    },
-    {
-      "headline": "A Chicago nonprofit is seeking donors to help more than 100 families this holiday",
-      "summary": "Invisible Book Bag, a Chicago nonprofit, is asking individuals and businesses to support more than 100 families through its 2026 Adopt-A-Family programme. Now in its eighth year, the programme has grown from 33 families to more than 100 households a year and provides gifts and essentials to families facing hardship. Gift drop-off closes 17 December, followed by a volunteer wrapping party and a distribution celebration.",
-      "source": "Community Reported"
-    },
-    {
-      "headline": "Olympic volunteer crews marked a year of community service projects in Southern California",
-      "summary": "The organisers of the 2028 Los Angeles Olympics marked one year of community volunteer events on 5 December. More than 2,000 residents have taken part in 78 events, working with over 20 nonprofit and conservation groups, supporting food aid for more than 20,000 households and clearing more than 8,000 pounds of litter. About 100 volunteers joined a watershed cleanup at Elysian Park that day.",
-      "source": "Community Reported"
-    },
-    {
-      "headline": "A Toledo worker who tackled an armed attacker will receive a Carnegie heroism medal",
-      "summary": "The Carnegie Hero Fund Commission will give its Medal for Heroism to Tracy Allen Cole Jr. for his actions on 11 April 2025 while he was working at Sabira in Toledo, Ohio. He tackled and subdued a man who had fired a gun at a woman, though the safety was on. The attacker was later convicted of attempted murder and sentenced to at least 20 years in prison.",
-      "source": "Community Reported"
-    },
-    {
-      "headline": "A law firm's charity gave $35,000 to a cancer support group after a golf fundraiser",
-      "summary": "Lagerlof Cares donated $35,000 to the Cancer Support Community of the Greater San Gabriel Valley. The money was raised at its yearly golf tournament and wine tasting on 23 October at Brookside Golf Club, where 144 golfers sold out the tournament and more than 200 guests attended the dinner.",
-      "source": "Community Reported"
-    },
-    {
-      "headline": "A Maryland Army veteran who served 26 years received a new roof from a nonprofit",
-      "summary": "Operation Raise the Roof replaced the roof of retired Army Sgt. Flora Wilson, a Maryland veteran with 26 years of service. She was the nonprofit's 35th roof recipient, and the group currently replaces one roof each quarter. The founder of a roofing company serves on the nonprofit's board.",
-      "source": "Community Reported"
-    },
-    {
-      "headline": "A Houston furniture store is giving 100 recliners to seniors and caregivers",
-      "summary": "Gallery Furniture in Houston is giving away 100 recliners to seniors and caregivers with physical challenges through Christmas. Fifty have already been delivered to four senior care facilities in the Houston area. Owner Jim McIngvale said the giveaway honours everyday heroes who care for loved ones.",
-      "source": "Community Reported"
-    },
-    {
-      "headline": "A Minneapolis nonprofit that makes adoption videos for foster children received $350,000",
-      "summary": "Chick-fil-A awarded $350,000 on 14 December to The Reel Hope Project, a Minneapolis nonprofit that makes videos to help foster children find adoptive families. It is the largest grant in the company's 2027 True Inspiration Awards, which will give $6.5 million to 61 nonprofits. The company linked the award to the Cathy family's history of fostering children.",
-      "source": "Community Reported"
-    },
-    {
-      "headline": "A Georgia Tech running back gave $7,500 of his endorsement money to a walk-on teammate",
-      "summary": "Georgia Tech running back Justice Haynes handed walk-on offensive lineman Jacob Benjamin a check for $7,500 on 14 December. Haynes said he decided to give away money from an endorsement deal he signed two months earlier and leaned on his faith in deciding how to use it.",
-      "source": "Community Reported"
-    },
-    {
-      "headline": "An Eugene car dealership donated 230 new bikes and helmets to local children",
-      "summary": "Kiefer Kia in Eugene announced on 11 December that it is donating 230 new bicycles and helmets to local children. The dealership also gave $5,800 to several local organisations, including a veterans' camp and Bags of Love. Its general manager said strong community support encouraged the dealership to push harder.",
-      "source": "Community Reported"
-    },
-    {
-      "headline": "A Bronx holiday event gave children gifts and older adults food in Parkchester",
-      "summary": "Healthfirst and the NYPD Community Affairs Bureau hosted their yearly Winter Wonderland event in Parkchester in the Bronx on 12 December. Children received gifts and had photos with Santa, older adults were served food donated by a local business, and police offered free child ID kits.",
-      "source": "Community Reported"
-    },
-    {
-      "headline": "St. Jude families boarded a holiday flight to the North Pole in Memphis",
-      "summary": "Delta Air Lines and Memphis's airport hosted a holiday flight to the North Pole for children and families from St. Jude Children's Research Hospital. Dozens of volunteers helped host the event. One five-year-old patient from Tennessee asked Santa for a bunny.",
-      "source": "Community Reported"
-    },
-    {
-      "headline": "A Houston business owner is paying the electricity bills of 10 families",
-      "summary": "Steve Rogers, owner of Bar 5015 and Almeda Hospitality Group, is continuing his Christmas Light Bills initiative, which will pay the electricity bills of 10 Houston-area families. People can nominate a family in need by 20 December. A giveaway at a fuel station follows on 21 December.",
-      "source": "Community Reported"
-    },
-    {
-      "headline": "Lubbock's Salvation Army kettles have raised more than $103,000 toward a $275,000 goal",
-      "summary": "The Salvation Army of Texas South Plains said its Lubbock Red Kettle campaign had raised $103,512.29 of its $275,000 goal as of 14 December. Bell ringers will keep collecting outside local stores through Christmas Eve. A Salvation Army major said the money stays in Lubbock to support local services.",
-      "source": "Community Reported"
-    },
-    {
-      "headline": "A Grand Rapids concert venue gave $6,060 to a harm reduction group",
-      "summary": "GLC Live at 20 Monroe, a concert venue in Grand Rapids, donated $6,060 to the Grand Rapids Red Project through its Posters For People programme. The Red Project said the money will cover supplies for about 600 participants in its harm reduction work.",
-      "source": "Community Reported"
-    },
-    {
-      "headline": "Maine food pantries report bare shelves and rising need before the holidays",
-      "summary": "Food banks and pantries in Maine are seeing high demand and empty shelves heading into the holiday season. Local organisers say pantries need non-perishable donations and financial support as the number of people seeking help keeps growing. Waldo County Bounty's programme buys fresh food from 30 local farms for pantries and soup kitchens.",
-      "source": "Community Reported"
-    },
-    {
-      "headline": "Celebrities helped wrap holiday presents at a Baby2Baby giveback event in Los Angeles",
-      "summary": "Chrissy Teigen stopped by Baby2Baby's giveback event in Los Angeles on 13 December to help wrap presents for the holiday season. Jenna Dewan, Emma Chamberlain and Zooey Deschanel were among those who joined her.",
-      "source": "Community Reported"
-    },
-    {
-      "headline": "A six-stop food tour delivered 30,000 fresh food boxes across the country",
-      "summary": "Chiquita, Fresh Express and Planet Harvest said their 2026 Fresh Communities Tour delivered 30,000 boxes of fresh food, reaching more than 120,000 people. The six-stop tour ended on 10 December at a ministry in Miami. The companies said they plan to keep expanding access to fresh food.",
-      "source": "Community Reported"
-    },
-    {
-      "headline": "A Columbia nonprofit serving homeless families received a $100,000 grant",
-      "summary": "Bank of America will give Homeless No More in Columbia, South Carolina, $100,000 over two years after naming it the 2026 Columbia Neighborhood Builder. The money will support the nonprofit's homelessness and housing services in the Midlands, including emergency help and transitional shelter. Its leaders will also receive leadership training.",
-      "source": "Community Reported"
-    },
-    {
-      "headline": "A Grand Prairie nonprofit helping homeless families received a $1,000 donation",
-      "summary": "A Texas television station and a grocery chain donated $1,000 to LifeLine for Families, a Grand Prairie nonprofit that helps families experiencing homelessness, announced on 14 December. The nonprofit is one of 11 local organisations being featured in the partners' spotlight.",
-      "source": "Community Reported"
-    },
-    {
-      "headline": "Dayton Rotarians donated pajamas, socks and blankets for hospice patients",
-      "summary": "Members of the Dayton Rotary Club brought pajamas, socks and soft blankets for the Harbor Hospice PJ & Sock Drive to their yearly Christmas social on 14 December. The club also welcomed new and returning members at the dinner.",
-      "source": "Community Reported"
-    },
-    {
-      "headline": "A country singer and a restaurant chain gave 200 bikes to Nashville children",
-      "summary": "Bailey Zimmerman and Raising Cane's donated 200 bicycles and helmets to children from the Boys & Girls Clubs of Middle Tennessee on 9 December in Nashville. The gift doubled the 100 bikes given the year before. The chain plans to give 5,000 bicycles across 30 cities, inspired by its founder's memory of getting a bike for Christmas.",
-      "source": "Community Reported"
-    },
-    {
-      "headline": "A single father who had been homeless received a furnished Habitat home",
-      "summary": "A single father who had experienced homelessness received a fully furnished home through Southern Crescent Habitat for Humanity in December. He is the first homeowner in his family.",
-      "source": "Community Reported"
-    },
-    {
-      "headline": "A Fort St. John fundraiser raised $6,500 for community living programmes",
-      "summary": "Scott Emslie raised $6,500 for the Fort St. John Association for Community Living by selling boards. The money will support the association's mental health programmes. He said this will be the last year he runs the fundraiser, as the programme is becoming able to sustain itself.",
-      "source": "Community Reported"
-    },
-    {
-      "headline": "An Iowa City charity began its 39th holiday grocery programme for families",
-      "summary": "CommUnity Crisis Services & Food Bank is running its 39th Project Holiday from 14 to 19 December in Iowa City, with a bigger focus on delivering groceries to families. The organisation said demand for food help remains high, and grocery deliveries in November more than doubled from the previous year.",
-      "source": "Community Reported"
-    },
-    {
-      "headline": "An Eau Claire partnership helped 122 people facing homelessness find housing in 2026",
-      "summary": "Housing Our Neighbors Collaborative, a joint effort of the city, county and community partners in Eau Claire County, Wisconsin, helped 122 people struggling with housing in 2026. Its work includes finding places for families and children living on the streets and stopping others from losing their homes. A county official said outreach workers are seeing more older people become homeless for the first time.",
-      "source": "Community Reported"
-    },
-    {
-      "headline": "Bend volunteers will deliver holiday gifts to more than 350 seniors in care homes",
-      "summary": "The Assistance League of Bend plans to deliver personal holiday gifts to more than 350 seniors in 17 long-term care facilities across Bend, La Pine and Redmond, Oregon, on 17 December. It is the programme's 32nd year. Staff at the facilities ask residents what they would like for Christmas.",
-      "source": "Community Reported"
-    },
-    {
-      "headline": "A community Christmas single aims to raise £10,000 for children's hospices in East Anglia",
-      "summary": "The Catch a Shooting Star fundraising campaign released a Christmas single on 1 December to raise £10,000 for East Anglia's Children's Hospices. The song was written by children's author and songwriter Damian Carruthers, who said it was inspired by acts of kindness, and produced by Stef Judd.",
-      "source": "Community Reported"
-    },
-    {
-      "headline": "Two men who saved brothers from drowning in Lake Huron will receive Carnegie medals",
-      "summary": "The Carnegie Hero Fund Commission will award its medal for heroism to Dean Stitt of Florida and Corey Lee Hubbard of Michigan for rescuing two brothers from drowning in Lake Huron near East Tawas on 30 May 2022. Both men swam out to reach the brothers, who were revived with CPR on shore.",
-      "source": "Community Reported"
-    },
-    {
-      "headline": "A Queens restaurant family held its 16th Christmas toy giveaway for children",
-      "summary": "The Sahai family hosted its 16th Children's Christmas Toy Giveaway on 6 December at Flamingo Restaurant in South Ozone Park, Queens. Up to 200 children usually attend the free event, where a New York State Supreme Court justice served food. The family's matriarch said they started the giveaway to give back to their customers.",
-      "source": "Community Reported"
-    },
-    {
-      "headline": "A Nashville food bank served 250 families at a drive-thru giveaway",
-      "summary": "Second Harvest Food Bank held a drive-thru food giveaway in Nashville on 14 December that provided fresh food to 250 families. Volunteers handed out milk, bread, eggs, potatoes and a choice of turkey or ham, and the line of cars stretched around the block.",
-      "source": "Community Reported"
-    },
-    {
-      "headline": "Lincoln police are delivering $300 gifts to 63 families for the holidays",
-      "summary": "The Lincoln Police Department began giving $300 cash gifts to 63 Lincoln families through its sixth yearly Random Acts of Kindness programme, run with Better World Today. Officers from different teams deliver the envelopes at grocery stores, community centres and daycares through Christmas. The gifts are meant to help families facing financial hardship.",
-      "source": "Community Reported"
-    },
-    {
-      "headline": "A Fresno dairy gave $1 million and a building site to a local foundation",
-      "summary": "Producers Dairy presented the Fresno Area Hispanic Foundation with $1 million and the deed to a property on East Belmont Avenue on 11 December. The foundation plans to turn the site into a community centre and will hold meetings with residents about how it should be used. The dairy's chief executive said the family-owned company values giving back.",
-      "source": "Community Reported"
-    },
-    {
-      "headline": "A Tri-Cities volunteer with 3,000 hours of legal aid work won a statewide award",
-      "summary": "Mark Von Weber, a limited license legal technician, received the Washington State Bar Association's Local Hero Award for his volunteer work with the Benton-Franklin Legal Aid Society. He has given more than 3,000 hours over the past three years. He had the plaque inscribed as accepted on behalf of all the society's volunteers.",
-      "source": "Community Reported"
-    },
-    {
-      "headline": "A private donor bought a downtown Pasco building for a nonprofit serving women",
-      "summary": "A private donor from out of town bought a downtown Pasco building for $380,000 and gave it to Grace Collective, a nonprofit that serves women living in poverty. The new space lets the organisation expand its paid training programme, which currently serves 25 women.",
-      "source": "Community Reported"
-    },
-    {
-      "headline": "Delta elementary students are selling handmade cards to support a children's hospital",
-      "summary": "Grade 5 and 6 students at Pebble Hill Traditional Elementary School in Delta, British Columbia, are selling holiday cards they made from recycled yarn to raise money for BC Children's Hospital. The cards cost $2 or a donation, and all proceeds go to the hospital. The project is part of the school's environmental team.",
-      "source": "Community Reported"
-    },
-    {
-      "headline": "A Barrie couple's 15th Christmas food drive is close to its $10,000 goal",
-      "summary": "Bob and Carol Bellamy's 15th Christmas food drive and fundraiser had collected 1,902 pounds of food and $9,530.30 for the Barrie Food Bank as of the morning of 14 December. That left it $469.30 short of its $10,000 goal, with the drive running until 15 December. It begins each year with a parade through Barrie's east end collecting food and money.",
-      "source": "Community Reported"
-    },
-    {
-      "headline": "A Sudbury service club gave Christmas food baskets to 98 families",
-      "summary": "Club Richelieu Les Patriotes gave Christmas food baskets to 98 Greater Sudbury families on 12 December at a local school. Club members and helpers sorted hundreds of boxes of food to prepare the baskets, which included chicken, pork and potatoes. Desjardins and two other Richelieu clubs helped pay for the distribution.",
-      "source": "Community Reported"
-    },
-    {
-      "headline": "Red Cross volunteers responded to more than 1,100 disasters in the South Dakota region",
-      "summary": "The American Red Cross said its trained volunteers responded to 1,159 disasters across the South Dakota region in the past year, from single-family house fires to floods and tornadoes. In January, volunteers arrived within hours at an apartment fire in Kyle that displaced more than 70 people, working alongside tribal leaders and nonprofits.",
-      "source": "Community Reported"
-    },
-    {
-      "headline": "A Lincoln soup kitchen is seeking donations as demand for free meals grows",
-      "summary": "Community Action is asking for donations to its Gathering Place soup kitchen in Lincoln, Nebraska, as more people come for free meals. The kitchen served more than 57,000 meals over the past year. Donations made by 31 December will be matched dollar for dollar.",
-      "source": "Community Reported"
-    },
-    {
-      "headline": "A farmer who walked 142 miles for mental health awareness was honoured by young farmers",
-      "summary": "Sam Stables, co-founder of We Are Farming Minds, received a special award for outstanding contribution to Young Farmers' Clubs at an awards ceremony on 13 December. The award recognises his work raising awareness of mental health challenges, including a 142-mile walk to London that raised nearly £50,000.",
-      "source": "Community Reported"
-    },
-    {
-      "headline": "A Thunder Bay charity tree contest collected a record 13,000 food items",
-      "summary": "The DEK Foundation won the third yearly charity Christmas tree competition at Reid's Furniture in Thunder Bay, collecting the most food donations for the third year running. Nine charities each decorated a tree, and the public voted by donating non-perishable food. More than 13,000 food items were collected for the Regional Food Distribution Association, a record.",
-      "source": "Community Reported"
-    },
-    {
-      "headline": "Musician YOSHIKI gave $100,000 to an Asian American foundation in memory of a slain chef",
-      "summary": "Japanese musician YOSHIKI announced a $100,000 donation to The Asian American Foundation on 9 December, when he received a humanitarian award at Carnegie Hall. The gift honours Jacky Jie Cai Liang, a Chinese immigrant chef who died after an attack in Brooklyn. The foundation, which works against hate and discrimination, has helped Liang's family find legal support.",
-      "source": "Community Reported"
-    },
-    {
-      "headline": "Laredo police officers took 20 elementary students holiday shopping",
-      "summary": "Twenty students from Michael S. Ryan Elementary School in Laredo shopped for holiday gifts with Laredo police officers at a Heroes and Helpers event at a Target store. Target paid for the shopping, and officers and store employees helped wrap the gifts. The students also met the store mascot and Santa.",
-      "source": "Community Reported"
-    },
-    {
-      "headline": "A Baltimore charity has given families of sick children more than a million overnight stays",
-      "summary": "The Believe In Tomorrow Children's Foundation announced on 14 December that it has provided more than one million overnight stays for critically ill children and their families. The Baltimore nonprofit has served families from all 50 states and more than 90 countries. It is building a $30 million Children's House at Johns Hopkins, its largest project so far.",
-      "source": "Community Reported"
-    },
-    {
-      "headline": "A Brooklyn toy giveaway brought gifts to more than 2,300 children and teens",
-      "summary": "The Shawn Carter Foundation held its yearly toy giveaway in Brooklyn on the weekend of 13 December, giving gifts to more than 2,300 children and teenagers up to age 18. The event took place at a building near the Marcy Houses. Gifts included bicycles, games, printers, tablets and laptops.",
-      "source": "Community Reported"
-    },
-    {
-      "headline": "A Reno Christmas tree lot is offering discounts in exchange for food donations",
-      "summary": "Jake's Jolly Trees, a Christmas tree lot on Kietzke Lane in Reno, is running a food drive for the Food Bank of Northern Nevada from 14 to 17 December. Customers who bring at least one non-perishable food item get 40 percent off a tree. The co-owners said they wanted to serve a part of town without a nearby lot and give back to the community.",
-      "source": "Community Reported"
     },
     {
       "headline": "A physics PhD from a São Paulo periphery wants to teach and open doors for his community",
@@ -1071,11 +451,6 @@
       "headline": "Forest Service workers in Pennsylvania ran their own summer collection for nearby pantries",
       "summary": "When a government-wide food drive was paused, staff at Allegheny National Forest organised a six-week collection of their own. Non-perishable food, toiletries, cleaning supplies, and baby-care items were gathered at forest offices and a nearby lab, then shared among Salvation Army posts, a community-action group, and two local churches. Employees could also give money to a food bank of their choice.",
       "source": "USDA"
-    },
-    {
-      "headline": "Grassroots groups across Britain offered warmth, gifts and repairs to neighbours this Christmas",
-      "summary": "A roundup describes community projects supporting people through winter in the UK. Warm Welcome coordinates more than 5,900 free warm spaces, and volunteers with the charity Just Helping collected 73,000 Christmas trees after the previous Christmas, raising 1.54 million pounds for local causes. Other groups include volunteer repair cafés, hundreds of volunteers packing winter warmth packs, and a village group that collects surplus supermarket food every night for people in need.",
-      "source": "Positive News"
     }
   ]
 }
