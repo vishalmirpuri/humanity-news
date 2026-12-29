@@ -1,7 +1,12 @@
 {
   "title": "1HeartBeat - Humanity",
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "items": [
+    {
+      "headline": "Banco do Brasil foundation gives money for food and supplies after heavy rains in Mato Grosso do Sul",
+      "summary": "Heavy rains over Christmas affected families, businesses and farmers in Mato Grosso do Sul. The Banco do Brasil Foundation will provide R$100,000 and run a nationwide fundraising campaign open to the bank’s customers, employees and the public. The money will buy food, hygiene and cleaning kits and other necessities, which partner organisations in the affected areas will distribute. The bank also announced easier credit terms and priority insurance help for those affected.",
+      "source": "Agência Brasil"
+    },
     {
       "headline": "A neighbour went back into a burning care home in Porto Belo to help older residents out",
       "summary": "On the evening of 25 December, a fire swept through the Lírio do Campo care home in Porto Belo, Santa Catarina. A neighbour went inside several times, and fire commander Lieutenant Colonel Silva Martins said that neighbour and other people nearby helped rescue about five residents. The neighbour was hurt and taken to Hospital Ruth Cardoso, where officials later said he was doing well. Fourteen people died in the fire.",
@@ -406,11 +411,6 @@
       "headline": "Neighbours in a Syrian town are rebuilding shattered classrooms with their own tools and time",
       "summary": "In Talbisseh, in Syria’s Homs countryside, residents launched a grassroots drive after conflict left schools without windows, doors, desks and blackboards. Carpenters, metalworkers and labourers have given unpaid time, and the campaign has already helped 13 schools while raising more than £75,000. Syria’s education ministry later sent 380 desks, and children who once sat on bare metal frames are returning to proper chairs as bathrooms and windows are restored.",
       "source": "Positive News"
-    },
-    {
-      "headline": "Volunteer repairers in a Cornish town hall spent an evening fixing neighbours’ everyday belongings",
-      "summary": "At a repair café in Penryn, Cornwall, a handful of volunteers spent a three-hour evening mending vacuum cleaners, jeans, a laptop, a lamp, a clock and an electric skateboard, and replacing buttons, zips, fuses and bulbs. They do not charge for their time, asking at most a small donation, and they also show owners how to make simple fixes. The international repair-café network is said to include 3,823 cafés, among them 446 in the United Kingdom.",
-      "source": "The Conversation"
     }
   ]
 }
